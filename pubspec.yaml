@@ -1,0 +1,29 @@
+name: nami_store
+description: A premium responsive fashion e-commerce application built with Flutter.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  google_fonts: ^8.2.1
+  http: ^1.6.0
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.5
+  cached_network_image: ^3.4.1
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
